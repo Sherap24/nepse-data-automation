@@ -1,0 +1,26 @@
+{
+  "collection_time": "2026-12-04T11:47:47.393915+05:45",
+  "collection_time_npt": "2026-12-04 11:47:47 NPT",
+  "day_of_week": "Friday",
+  "market_schedule": "Friday - Trading Hours: 11:00 AM - 1:00 PM NPT",
+  "total_records": 543,
+  "successful_endpoints": [
+    "live_market",
+    "summary",
+    "top_gainers",
+    "top_losers",
+    "nepse_index",
+    "supply_demand"
+  ],
+  "records_by_source": {
+    "live_market": 281,
+    "top_losers": 168,
+    "top_gainers": 91,
+    "summary": 1,
+    "nepse_index": 1,
+    "supply_demand": 1
+  },
+  "filename": "nepse_cloud_20261204_114747.csv",
+  "market_open": true,
+  "collection_method": "cloud_automated"
+}
